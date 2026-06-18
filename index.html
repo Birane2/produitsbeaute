@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Éclat Beauté | Boutique de produits de beauté</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navigation principale">
+      <a class="logo" href="#accueil" aria-label="Éclat Beauté accueil">
+        <span class="logo-mark">É</span>
+        <span>Éclat Beauté</span>
+      </a>
+
+      <button class="mobile-menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#produits">Produits</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="cart-toggle" type="button" aria-label="Ouvrir le panier">
+        <span class="cart-icon">🛍</span>
+        <span>Panier</span>
+        <span class="cart-count">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Beauté naturelle, rituel moderne</p>
+        <h1>Des essentiels beauté choisis pour révéler votre éclat.</h1>
+        <p class="hero-description">
+          Découvrez une sélection élégante de soins visage, maquillage, parfums,
+          cheveux et accessoires pour composer une routine douce et raffinée.
+        </p>
+        <a class="primary-btn" href="#produits">Découvrir les produits</a>
+      </div>
+    </section>
+
+    <section id="collection" class="features" aria-label="Avantages boutique">
+      <article>
+        <span>01</span>
+        <h2>Formules sélectionnées</h2>
+        <p>Des produits pensés pour le confort, l’éclat et la simplicité du quotidien.</p>
+      </article>
+      <article>
+        <span>02</span>
+        <h2>Expérience soignée</h2>
+        <p>Une boutique claire, rapide et agréable sur ordinateur, tablette et mobile.</p>
+      </article>
+      <article>
+        <span>03</span>
+        <h2>Panier intelligent</h2>
+        <p>Ajoutez, ajustez et supprimez vos coups de cœur avec un total mis à jour.</p>
+      </article>
+    </section>
+
+    <section id="produits" class="products-section">
+      <div class="section-heading">
+        <p class="eyebrow">Boutique</p>
+        <h2>Nos produits beauté</h2>
+      </div>
+
+      <div class="filters" aria-label="Filtres produits">
+        <label class="search-box">
+          <span>Rechercher</span>
+          <input id="searchInput" type="search" placeholder="Nom du produit..." autocomplete="off">
+        </label>
+
+        <div class="category-filters" role="group" aria-label="Filtrer par catégorie">
+          <button class="filter-btn active" type="button" data-category="all">Tous</button>
+          <button class="filter-btn" type="button" data-category="soins visage">Soins visage</button>
+          <button class="filter-btn" type="button" data-category="maquillage">Maquillage</button>
+          <button class="filter-btn" type="button" data-category="parfums">Parfums</button>
+          <button class="filter-btn" type="button" data-category="cheveux">Cheveux</button>
+          <button class="filter-btn" type="button" data-category="accessoires">Accessoires</button>
+        </div>
+      </div>
+
+      <div id="productsGrid" class="products-grid" aria-live="polite"></div>
+      <p id="emptyState" class="empty-state" hidden>Aucun produit ne correspond à votre recherche.</p>
+    </section>
+  </main>
+
+  <aside class="cart-panel" aria-label="Panier">
+    <div class="cart-header">
+      <div>
+        <p class="eyebrow">Votre sélection</p>
+        <h2>Panier</h2>
+      </div>
+      <button class="cart-close" type="button" aria-label="Fermer le panier">×</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">0 MAD</strong>
+      </div>
+      <button class="checkout-btn" type="button">Commander</button>
+    </div>
+  </aside>
+
+  <div class="overlay"></div>
+
+  <footer id="contact" class="site-footer">
+    <p>© 2026 Éclat Beauté. Tous droits réservés.</p>
+    <p>contact@eclatbeaute.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
