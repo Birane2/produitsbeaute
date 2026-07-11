@@ -10,8 +10,12 @@ const CATEGORY_META = {
   makeup: { label: "Makeup", icon: "fa-palette" },
 };
 
-const currencyFormatter = new Intl.NumberFormat("fr-FR", { style: "currency", currency: "EUR" });
-const formatPrice = (value) => currencyFormatter.format(value);
+/* Taux de conversion configurable : les prix DummyJSON sont en USD, le site
+   n'affiche jamais que du MRU (Ouguiya mauritanienne). */
+const USD_TO_MRU_RATE = 39.8;
+
+const mruFormatter = new Intl.NumberFormat("fr-FR", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+const formatPrice = (usdValue) => `${mruFormatter.format(usdValue * USD_TO_MRU_RATE)} MRU`;
 
 let catalog = [];
 let activeCategory = "all";
