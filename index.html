@@ -3,123 +3,358 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Éclat Beauté | Boutique de produits de beauté</title>
-  <link rel="stylesheet" href="style.css">
+  <title>BeautyLux | Boutique de beauté premium</title>
+  <meta name="description" content="BeautyLux — soins, maquillage et parfums premium. Boutique en ligne élégante et moderne.">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='Poppins,sans-serif' font-weight='700'>B</text></svg>">
+
+  <!-- Polices -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Icônes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="navbar" aria-label="Navigation principale">
-      <a class="logo" href="#accueil" aria-label="Éclat Beauté accueil">
-        <span class="logo-mark">É</span>
-        <span>Éclat Beauté</span>
-      </a>
 
-      <button class="mobile-menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="header-top">
+      <p>Livraison offerte dès 50 € d'achat — Rituel beauté livré chez vous ✦</p>
+    </div>
+
+    <div class="navbar container">
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
       </button>
 
-      <ul class="nav-links">
-        <li><a href="#accueil">Accueil</a></li>
-        <li><a href="#produits">Produits</a></li>
-        <li><a href="#collection">Collection</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+      <a href="#home" class="logo">Beauty<span>Lux</span></a>
 
-      <button class="cart-toggle" type="button" aria-label="Ouvrir le panier">
-        <span class="cart-icon">🛍</span>
-        <span>Panier</span>
-        <span class="cart-count">0</span>
-      </button>
-    </nav>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#shop" class="nav-link">Shop</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#best-sellers" class="nav-link">Best Sellers</a>
+        <a href="#new-arrivals" class="nav-link">New Arrivals</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-icons">
+        <button class="icon-btn" id="searchToggle" aria-label="Rechercher">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="icon-btn" id="wishlistToggle" aria-label="Favoris">
+          <i class="fa-solid fa-heart"></i>
+          <span class="icon-badge" id="wishlistCount">0</span>
+        </button>
+        <button class="icon-btn" id="cartToggle" aria-label="Panier">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="icon-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
   </header>
 
-  <main>
-    <section id="accueil" class="hero">
-      <div class="hero-content">
-        <p class="eyebrow">Beauté naturelle, rituel moderne</p>
-        <h1>Des essentiels beauté choisis pour révéler votre éclat.</h1>
-        <p class="hero-description">
-          Découvrez une sélection élégante de soins visage, maquillage, parfums,
-          cheveux et accessoires pour composer une routine douce et raffinée.
-        </p>
-        <a class="primary-btn" href="#produits">Découvrir les produits</a>
+  <!-- ===================== SEARCH OVERLAY ===================== -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-box">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="searchInput" placeholder="Rechercher un produit, une marque..." autocomplete="off">
+      <button class="icon-btn" id="searchClose" aria-label="Fermer la recherche"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-content fade-in">
+      <p class="hero-tag">Nouvelle collection</p>
+      <h1>Révélez votre <span>éclat naturel</span></h1>
+      <p class="hero-subtitle">Des soins et cosmétiques d'exception, sélectionnés pour vous.</p>
+      <a href="#shop" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- ===================== CATEGORIES ===================== -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <div class="section-title fade-in">
+        <p class="eyebrow">Explorer</p>
+        <h2>Nos catégories</h2>
       </div>
-    </section>
 
-    <section id="collection" class="features" aria-label="Avantages boutique">
-      <article>
-        <span>01</span>
-        <h2>Formules sélectionnées</h2>
-        <p>Des produits pensés pour le confort, l’éclat et la simplicité du quotidien.</p>
-      </article>
-      <article>
-        <span>02</span>
-        <h2>Expérience soignée</h2>
-        <p>Une boutique claire, rapide et agréable sur ordinateur, tablette et mobile.</p>
-      </article>
-      <article>
-        <span>03</span>
-        <h2>Panier intelligent</h2>
-        <p>Ajoutez, ajustez et supprimez vos coups de cœur avec un total mis à jour.</p>
-      </article>
-    </section>
+      <div class="category-grid" id="categoryGrid"></div>
+    </div>
+  </section>
 
-    <section id="produits" class="products-section">
-      <div class="section-heading">
+  <!-- ===================== FEATURED PRODUCTS ===================== -->
+  <section class="featured" id="featured">
+    <div class="container">
+      <div class="section-title fade-in">
+        <p class="eyebrow">Sélection</p>
+        <h2>Featured Products</h2>
+      </div>
+      <div class="products-grid" id="featuredGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===================== BEST SELLERS ===================== -->
+  <section class="best-sellers" id="best-sellers">
+    <div class="container">
+      <div class="section-title fade-in">
+        <p class="eyebrow">Les incontournables</p>
+        <h2>Best Sellers</h2>
+      </div>
+      <div class="products-grid" id="bestSellersGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===================== NEW ARRIVALS ===================== -->
+  <section class="new-arrivals" id="new-arrivals">
+    <div class="container">
+      <div class="section-title fade-in">
+        <p class="eyebrow">Fraîchement arrivé</p>
+        <h2>New Arrivals</h2>
+      </div>
+      <div class="products-grid" id="newArrivalsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===================== SHOP (catalogue complet) ===================== -->
+  <section class="shop" id="shop">
+    <div class="container">
+      <div class="section-title fade-in">
         <p class="eyebrow">Boutique</p>
-        <h2>Nos produits beauté</h2>
+        <h2>Tous nos produits</h2>
       </div>
 
-      <div class="filters" aria-label="Filtres produits">
-        <label class="search-box">
-          <span>Rechercher</span>
-          <input id="searchInput" type="search" placeholder="Nom du produit..." autocomplete="off">
-        </label>
+      <div class="shop-controls fade-in">
+        <div class="filter-chips" id="filterChips">
+          <button class="chip active" data-category="all">Beauty</button>
+          <button class="chip" data-category="fragrances">Fragrances</button>
+          <button class="chip" data-category="skin-care">Skin Care</button>
+          <button class="chip" data-category="hair-care">Hair Care</button>
+          <button class="chip" data-category="makeup">Makeup</button>
+        </div>
 
-        <div class="category-filters" role="group" aria-label="Filtrer par catégorie">
-          <button class="filter-btn active" type="button" data-category="all">Tous</button>
-          <button class="filter-btn" type="button" data-category="soins visage">Soins visage</button>
-          <button class="filter-btn" type="button" data-category="maquillage">Maquillage</button>
-          <button class="filter-btn" type="button" data-category="parfums">Parfums</button>
-          <button class="filter-btn" type="button" data-category="cheveux">Cheveux</button>
-          <button class="filter-btn" type="button" data-category="accessoires">Accessoires</button>
+        <label class="sort-select">
+          <span>Trier par</span>
+          <select id="sortSelect">
+            <option value="default">Pertinence</option>
+            <option value="price-asc">Prix croissant</option>
+            <option value="price-desc">Prix décroissant</option>
+            <option value="rating">Mieux notés</option>
+            <option value="newest">Nouveautés</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="products-grid" id="shopGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>Aucun produit ne correspond à votre recherche.</p>
+    </div>
+  </section>
+
+  <!-- ===================== NEWSLETTER ===================== -->
+  <section class="newsletter">
+    <div class="container newsletter-inner fade-in">
+      <i class="fa-solid fa-envelope-open-text"></i>
+      <h2>Rejoignez le rituel BeautyLux</h2>
+      <p>Offres exclusives et nouveautés, directement dans votre boîte mail.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Votre adresse email" required id="newsletterEmail">
+        <button type="submit" class="btn btn-primary">S'inscrire</button>
+      </form>
+      <p class="newsletter-success" id="newsletterSuccess" hidden>Merci ! Votre inscription est confirmée.</p>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-title fade-in">
+        <p class="eyebrow">Nous trouver</p>
+        <h2>Contact</h2>
+      </div>
+
+      <div class="contact-grid fade-in">
+        <div class="contact-info">
+          <div class="info-card">
+            <ul class="info-list">
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Avenue Gamal Abdel Nasser, Tevragh-Zeina, Nouakchott, Mauritanie</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:+22245252525">+222 45 25 25 25</a>
+              </li>
+              <li>
+                <i class="fa-brands fa-whatsapp"></i>
+                <a href="https://wa.me/22236252525" target="_blank" rel="noopener">+222 36 25 25 25</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:contact@beautylux.mr">contact@beautylux.mr</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-globe"></i>
+                <a href="https://www.beautylux.mr" target="_blank" rel="noopener">www.beautylux.mr</a>
+              </li>
+            </ul>
+
+            <div class="info-hours">
+              <h3><i class="fa-regular fa-clock"></i> Horaires d'ouverture</h3>
+              <div class="hours-row"><span>Lundi - Samedi</span><span>09h00 - 20h00</span></div>
+              <div class="hours-row"><span>Dimanche</span><span class="closed">Fermé</span></div>
+            </div>
+
+            <div class="social-icons">
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+              <a href="#" aria-label="Snapchat"><i class="fa-brands fa-snapchat"></i></a>
+            </div>
+          </div>
+
+          <div class="map-frame">
+            <iframe
+              src="https://www.google.com/maps?q=Avenue+Gamal+Abdel+Nasser,+Tevragh-Zeina,+Nouakchott,+Mauritanie&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="BeautyLux Mauritanie sur Google Maps"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="fullName">Nom complet</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Votre nom complet">
+            <span class="form-error" id="fullNameError"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="contactEmail">Adresse e-mail</label>
+            <input type="email" id="contactEmail" name="contactEmail" placeholder="vous@exemple.com">
+            <span class="form-error" id="contactEmailError"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="contactPhone">Numéro de téléphone</label>
+            <input type="tel" id="contactPhone" name="contactPhone" placeholder="+222 XX XX XX XX">
+            <span class="form-error" id="contactPhoneError"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="contactSubject">Sujet</label>
+            <input type="text" id="contactSubject" name="contactSubject" placeholder="Sujet de votre message">
+            <span class="form-error" id="contactSubjectError"></span>
+          </div>
+
+          <div class="form-row">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="contactMessage" rows="5" placeholder="Votre message..."></textarea>
+            <span class="form-error" id="contactMessageError"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Envoyer <i class="fa-solid fa-paper-plane"></i></button>
+          <p class="form-success" id="contactSuccess" hidden><i class="fa-solid fa-circle-check"></i> Votre message a bien été envoyé, merci !</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand">
+        <a href="#home" class="logo">Beauty<span>Lux</span></a>
+        <p class="footer-tagline">BeautyLux Mauritanie — votre boutique beauté premium à Nouakchott.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Snapchat"><i class="fa-brands fa-snapchat"></i></a>
         </div>
       </div>
 
-      <div id="productsGrid" class="products-grid" aria-live="polite"></div>
-      <p id="emptyState" class="empty-state" hidden>Aucun produit ne correspond à votre recherche.</p>
-    </section>
-  </main>
-
-  <aside class="cart-panel" aria-label="Panier">
-    <div class="cart-header">
-      <div>
-        <p class="eyebrow">Votre sélection</p>
-        <h2>Panier</h2>
+      <div class="footer-col">
+        <h3>Liens rapides</h3>
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#best-sellers">Best Sellers</a>
+        <a href="#new-arrivals">New Arrivals</a>
+        <a href="#contact">Contact</a>
       </div>
-      <button class="cart-close" type="button" aria-label="Fermer le panier">×</button>
+
+      <div class="footer-col">
+        <h3>Catégories</h3>
+        <a href="#shop" data-category="all">Beauty</a>
+        <a href="#shop" data-category="fragrances">Fragrances</a>
+        <a href="#shop" data-category="skin-care">Skin Care</a>
+        <a href="#shop" data-category="hair-care">Hair Care</a>
+        <a href="#shop" data-category="makeup">Makeup</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <a href="mailto:contact@beautylux.mr"><i class="fa-solid fa-envelope"></i> contact@beautylux.mr</a>
+        <a href="tel:+22245252525"><i class="fa-solid fa-phone"></i> +222 45 25 25 25</a>
+        <a href="https://wa.me/22236252525" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> +222 36 25 25 25</a>
+        <p><i class="fa-solid fa-location-dot"></i> Tevragh-Zeina, Nouakchott, Mauritanie</p>
+      </div>
     </div>
 
-    <div id="cartItems" class="cart-items"></div>
-
-    <div class="cart-footer">
-      <div class="cart-total">
-        <span>Total</span>
-        <strong id="cartTotal">0 MAD</strong>
+    <div class="container footer-payments">
+      <span>Moyens de paiement acceptés :</span>
+      <div class="payment-icons">
+        <i class="fa-brands fa-cc-visa" aria-label="Visa"></i>
+        <i class="fa-brands fa-cc-mastercard" aria-label="Mastercard"></i>
+        <i class="fa-brands fa-cc-paypal" aria-label="PayPal"></i>
       </div>
-      <button class="checkout-btn" type="button">Commander</button>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2024 BeautyLux Mauritanie. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== CART DRAWER ===================== -->
+  <aside class="drawer cart-drawer" id="cartDrawer" aria-label="Panier">
+    <div class="drawer-header">
+      <h2><i class="fa-solid fa-bag-shopping"></i> Votre panier</h2>
+      <button class="icon-btn" id="cartClose" aria-label="Fermer le panier"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-footer">
+      <div class="drawer-total">
+        <span>Total</span>
+        <strong id="cartTotal">0,00 €</strong>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">Commander</button>
     </div>
   </aside>
 
-  <div class="overlay"></div>
+  <!-- ===================== WISHLIST DRAWER ===================== -->
+  <aside class="drawer wishlist-drawer" id="wishlistDrawer" aria-label="Favoris">
+    <div class="drawer-header">
+      <h2><i class="fa-solid fa-heart"></i> Mes favoris</h2>
+      <button class="icon-btn" id="wishlistClose" aria-label="Fermer les favoris"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="drawer-body" id="wishlistItems"></div>
+  </aside>
 
-  <footer id="contact" class="site-footer">
-    <p>© 2026 Éclat Beauté. Tous droits réservés.</p>
-    <p>contact@eclatbeaute.com</p>
-  </footer>
+  <div class="overlay" id="overlay"></div>
 
-  <script src="script.js"></script>
+  <!-- ===================== TOAST ===================== -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
 </body>
 </html>
